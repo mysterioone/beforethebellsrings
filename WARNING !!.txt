@@ -1,0 +1,34 @@
+WARNING !! 
+BUKA FILE TEXT INI APABILA KEBINGGUNGAN MEMBUKA FILE GAME
+
+
+CARA MEMAINKAN GAME
+Pastikan terdapat lampiran file html bernama "Before_the_Bells_Ring_v4_visual_baru.html"
+Download file html tersebut
+Buka file hasil download dan anda akan dibawa laman baru (tab baru)
+Di laman inilah anda bisa bermain
+SELAMAT BERMAIN
+
+DESKRIPSI GAME
+Before the Bells Ring berlatar di Gereja HKTY Pugeran. Game edukasi interaktif ini dirancang untuk mengenalkan Tahun Liturgi, Liturgi Sabda, Tujuh Sakramen, Alat Liturgi, dan Urutan Tata Perayaan Ekaristi secara menyenangkan bagi OMK, Misdinar, dan mahasiswa.
+
+Tim Pengembang (Proyek UAS Agama Katolik)
+Jedida Sharon Maelissa - NIM 71261237 (Sharon)
+Gabriel Ken Siedharta - NIM 71261258 (Ken)
+Yosef Fredericio Magnus Jawa - NIM 71261257 (Cepot)
+Igglesia Vanggelistianu Rianantya - NIM 71261256 (Iggles)
+Raffael Enzo Julio Cruz - NIM 71261290 (Enzo)
+
+PANDUAN PERMAINAN
+Misi Utama
+Kumpulkan 6 Segel Liturgi dalam waktu 7 menit dengan menyelesaikan mini-game dari 6 petugas & rekan OMK di halaman Gereja HKTY Pugeran, lalu buka pintu gereja dan jawab pertanyaan penutup dari Romo Paulus di altar.
+
+Kontrol Permainan
+Bergerak					: Tombol arah WASD / Panah di keyboard atau D-Pad virtual di layar sentuh.
+Berinteraksi & Lanjut Dialog	: Tekan [E] / Spasi/Enter atau tombol Bicara / E.
+Ability Karakter			: Tekan [Q] atau tombol Ability / Q di HUD/Gamepad.
+Daftar Misi				: Tekan [M] atau tombol Misi di HUD.
+
+Sistem Nyawa, Penalti & Bonus
+Pemain memiliki 4 Nyawa (❤). Jawaban salah mengurangi 1 nyawa dan waktu -15 detik (kecuali perisai pasif Cepot aktif).
+Periksa Gua Maria Mini, Rosario Terjatuh, Buku Panduan Misdinar, dan Papan Pengumuman di halaman untuk bonus skor, waktu, nyawa, atau tambahan muatan ability!
